@@ -1,0 +1,11 @@
+# Ignora file di sistema Mac
+.DS_Store
+
+# Ignora file di log
+*.log
+
+exe
+
+# Ignora cartelle con le dipendenze
+node_modules/
+cmake-build-debug/
